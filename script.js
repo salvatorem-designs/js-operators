@@ -26,13 +26,27 @@ console.log('Hai', age, 'anni e ti mancano', yearsToHundred, 'anni per compierne
 
 // Selfwork 3
 
-let userValue = Number(prompt('Insert a number'));
-let userValue2 = Number(prompt('Insert a second number'));
+// let userValue = Number(prompt('Insert a number'));
+// let userValue2 = Number(prompt('Insert a second number'));
 
-let sum2 = userValue + userValue2;
-let subtraction = userValue - userValue2;
-let multiplication = userValue * userValue2;
-let division = userValue / userValue2;
-let power = userValue ** userValue2;
+// let sum2 = userValue + userValue2;
+// let subtraction = userValue - userValue2;
+// let multiplication = userValue * userValue2;
+// let division = userValue / userValue2;
+// let power = userValue ** userValue2;
 
-console.log(`Con i numeri da te scelti, i risultati delle varie operazioni sono: somma ${sum2}, sottrazione ${subtraction}, moltiplicazione ${multiplication}, divisione ${division}, potenza ${power}`);
+// console.log(`Con i numeri da te scelti, i risultati delle varie operazioni sono: somma ${sum2}, sottrazione ${subtraction}, moltiplicazione ${multiplication}, divisione ${division}, potenza ${power}`);
+
+
+// Selfwork 4
+
+let numberOfCats = 25;
+let catsInRow = 5;
+
+let rows = Math.floor(numberOfCats / catsInRow);
+
+let extraCats = numberOfCats % catsInRow;
+
+let missingCats = catsInRow - extraCats;
+
+console.log(`Ci sono ${rows} file di gatti e ne mancano ${missingCats} per una nuova fila, con un avanzo di ${extraCats}`);
